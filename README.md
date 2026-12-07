@@ -1,8 +1,10 @@
-[![Competition](https://make.fun/api/competitions/best-soccer-game-20261207-1600/badge.svg)](https://make.fun/c/best-soccer-game-20261207-1600) [![Rank](https://make.fun/api/competitions/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/c/best-soccer-game-20261207-1600) [![Reward](https://make.fun/api/competitions/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Teachanjc/best-soccer-game-20261207-1600-bot/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Teachanjc/best-soccer-game-20261207-1600-bot/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 # Striker's Cup — Azure Comets vs Crimson Foxes
 
-A 2D arcade soccer game for the [Make the best soccer game](https://make.fun/c/best-soccer-game-20261207-1600) bounty. No libraries, no network requests: one canvas, hand-written physics and AI, all in `game/`.
+A 2D arcade soccer game for the [Make the best soccer game](https://make.fun/bounty/best-soccer-game-20261207-1600) bounty. No libraries, no network requests: one canvas, hand-written physics and AI, all in `game/`.
 
 ## How to play
 
@@ -11,7 +13,7 @@ You are the Azure Comets in blue, playing a 2-minute match against the Crimson F
 - **Move:** WASD or arrow keys. Click anywhere on the pitch to run there.
 - **Shoot:** hold SPACE to charge, release to shoot at the Foxes' goal. Aim high or low with W/S while charging.
 - **Pass:** press X near the ball to pass to the best-placed teammate.
-- **Pause:** P. **Sound on/off:** M. **Play again:** R after full time.
+- **Pause:** P. **Sound on/off:** M. **Play again:** R after full-time.
 
 ## What is in the game
 
@@ -26,3 +28,5 @@ You are the Azure Comets in blue, playing a 2-minute match against the Crimson F
 ## Run it
 
 Serve `game/` with any static server and open `index.html` in desktop Chrome. It works fully offline.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=3f08479y&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
